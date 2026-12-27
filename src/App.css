@@ -1,0 +1,129 @@
+.game-container {
+  width: 100%;
+  max-width: 440px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 36px;
+  color: #1e293b;
+  margin: 0 0 10px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.game-status {
+  background: #e0e7ff;
+  color: #4338ca;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.square {
+  aspect-ratio: 1;
+  background: #f1f5f9;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 48px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.square:not(:disabled):hover {
+  background: #dbeafe;
+  border-color: #6366f1;
+}
+
+.square:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.square.x {
+  color: #4f46e5;
+}
+
+.square.o {
+  color: #f97316;
+}
+
+.restart-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.restart-button:hover {
+  background: #3730a3;
+}
+
+.history {
+  margin-top: 25px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 15px;
+}
+
+.history h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.history-button {
+  padding: 9px 14px;
+  margin: 4px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.history-button:hover {
+  background: #e0e7ff;
+}
+
+.history-button.active {
+  background: #4f46e5;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .game-container {
+    padding: 18px;
+    margin: 15px auto;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .square {
+    font-size: 36px;
+  }
+}
